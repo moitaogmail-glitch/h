@@ -1,0 +1,11 @@
+{
+	"geode": "4.4.0",
+	"gd": {
+		"android": "2.2091"
+	},
+	"id": "tenban.clickcounter",
+	"name": "Click Counter",
+	"version": "v1.0.0",
+	"developer": "Haivabinhnga",
+	"description": "Bo dem so lan cham man hinh."
+}
